@@ -1,0 +1,6 @@
+{
+  "name": "ReelForge",
+  "description": "Unlimited high-quality image and video generation with custom aspect ratios, specifically for social media creators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["IMAGE_GENERATION", "VIDEO_GENERATION"]
+}
